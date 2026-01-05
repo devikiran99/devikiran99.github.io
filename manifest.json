@@ -1,0 +1,36 @@
+{
+    "name": "Devikiran",
+    "short_name": "Devikiran",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "Devikiran's Profile",
+
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/profile192.jpg",
+            "sizes": "192x192",
+            "type": "image/jpg"
+        },
+        {
+            "src": "icons/profile512.jpg",
+            "sizes": "512x512",
+            "type": "image/jpg"
+        },
+        {
+            "src": "icons/profileMasked192.jpg",
+            "sizes": "192x192",
+            "type": "image/jpg",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/profileMasked512.jpg",
+            "sizes": "512x512",
+            "type": "image/jpg",
+            "purpose": "maskable"
+        }
+    ]
+}
